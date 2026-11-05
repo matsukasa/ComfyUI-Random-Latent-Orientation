@@ -68,9 +68,12 @@ class RandomLatentOrientation:
             return (latent,)
 
         output = latent.copy()
-        output["samples"] = samples.transpose(-2, -1)
+        # transpose() alone returns a view sharing storage with the input,
+        # so a downstream in-place edit would corrupt the source latent.
+        # contiguous() materializes an independent tensor.
+        output["samples"] = samples.transpose(-2, -1).contiguous()
         if noise_mask is not None:
-            output["noise_mask"] = noise_mask.transpose(-2, -1)
+            output["noise_mask"] = noise_mask.transpose(-2, -1).contiguous()
         return (output,)
 
 
