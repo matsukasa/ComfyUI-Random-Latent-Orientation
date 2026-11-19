@@ -1,0 +1,12 @@
+[project]
+name = "random-latent-orientation"
+version = "0.1.0"
+description = "Randomly swaps the height and width dimensions of a ComfyUI LATENT."
+dependencies = []
+
+[project.urls]
+Repository = "https://github.com/matsukasa/ComfyUI-Random-Latent-Orientation"
+
+[tool.comfy]
+PublisherId = "matsukasa"
+DisplayName = "Random Latent Orientation"
