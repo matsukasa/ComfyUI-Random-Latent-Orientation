@@ -1,5 +1,10 @@
 # Random Latent Orientation
 
+[![Version](https://img.shields.io/badge/dynamic/toml?url=https%3A%2F%2Fraw.githubusercontent.com%2Fmatsukasa%2FComfyUI-Random-Latent-Orientation%2Fmain%2Fpyproject.toml&query=%24.project.version&label=version)](https://registry.comfy.org/nodes/random-latent-orientation)
+[![ComfyUI Registry](https://img.shields.io/badge/ComfyUI-Registry-6a5acd)](https://registry.comfy.org/nodes/random-latent-orientation)
+[![Stars](https://img.shields.io/github/stars/matsukasa/ComfyUI-Random-Latent-Orientation)](https://github.com/matsukasa/ComfyUI-Random-Latent-Orientation/stargazers)
+[![Bluesky Followers](https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fpublic.api.bsky.app%2Fxrpc%2Fapp.bsky.actor.getProfile%3Factor%3Dmatsukasa0608.bsky.social&query=%24.followersCount&label=Bluesky%20Followers&logo=bluesky)](https://bsky.app/profile/matsukasa0608.bsky.social)
+
 ComfyUI の `LATENT` を受け取り、指定した確率で縦横を入れ替えるカスタムノードです。
 入力 LATENT のサイズを自動取得するため、幅や高さを入力し直す必要はありません。
 
